@@ -4,7 +4,7 @@ Exercise: https://courses.dallard.tech/linux/bash_exo/
 
 ## Part 1 - Shell
 
-- Default shell of my user: `echo $0` (running shell) or `dscl . -read ~/ UserShell` on macOS / `getent passwd $USER` on Linux
+- Default shell of my user: `echo $0` (running shell) or `dscl . -read /Users/$USER UserShell` on macOS / `getent passwd $USER` on Linux
 - Login shell: `echo $SHELL` (e.g. `/bin/zsh` on macOS, `/bin/bash` on most Linux distributions)
 - Framework: Oh My Zsh (zsh) or Oh My Bash (bash), then `plugins=(git)` in `~/.zshrc` / `~/.bashrc`
 - Git alias check: `gst` = `git status`
