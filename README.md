@@ -4,6 +4,7 @@ AIDAMS 2A - Object Oriented Programming (B. Dallard)
 
 | Folder | Exercise | Status |
 |---|---|---|
+| `01_bash_env/` | Bash script exercise: `env_install.sh` (python3, pip, Jupyter, brew doctor) + shell questions | done |
 | `02_git_workflow/` | Git mini exercise (commands + answers). Final repo: [bash-installer](https://github.com/Adri1duf/bash-installer) | done |
 | `03_oop_problems/operator_overloading.py` | Operator overloading (Complex, Person, Vector, Circle, Point2D, Matrix) | done |
 | `03_oop_problems/inheritance.py` | Inheritance (Vehicle, Person/Student/Employee, BankAccount/SavingsAccount) | done |
@@ -13,6 +14,7 @@ AIDAMS 2A - Object Oriented Programming (B. Dallard)
 Run the code:
 
 ```bash
+./01_bash_env/env_install.sh --dry-run
 python3 03_oop_problems/operator_overloading.py
 python3 03_oop_problems/inheritance.py
 python3 04_uml/hospital/hospital.py
